@@ -17,4 +17,17 @@ There are different types of relationship fields, each with different implicatio
 3. Master-details relationship → 1:M
 4. Many-to-many relationship → M:M
 
-[Good blog about Object Relationships of Salesforce](https://mindmajix.com/salesforce/object-relationships-overview-cloud-computing)
+
+**LookUp Relationship:**
+One to Many relationship links one record to another record.
+Can link standard to custom objects and vice versa, or link to the same object type (parent account, for instance).
+The field of objects gets its values from record of objects, if the record in object1 gets deleted the field becomes empty in objects2. In a 1-to-many relationship, if we delete the parent record, the child record will not get deleted.
+
+![LookUp Relationship](https://mindmajix.com/blogs/images/Screenshot_1611-460x150.png)
+
+**Creating look-up relationship:**
+
+![Creating look-up relationship:](https://mindmajix.com/blogs/images/Screenshot_162-460x447.png)
+
+
+[Source: Good blog about Object Relationships of Salesforce](https://mindmajix.com/salesforce/object-relationships-overview-cloud-computing)
